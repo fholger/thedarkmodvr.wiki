@@ -35,6 +35,23 @@ By default, the VR version renders a small dot indicating where your mouse is cu
 * `vr_aimIndicatorColorG` - determines the color of the aim indicator. This cvar affects its green channel, values are from 0 to 1
 * `vr_aimIndicatorColorB` - determines the color of the aim indicator. This cvar affects its blue channel, values are from 0 to 1
 * `vr_aimIndicatorColorA` - determines the color of the aim indicator. This cvar affects its alpha channel, values are from 0 to 1
+* `vr_aimIndicatorRangedMultiplier` - increases the depth range up to which the aim indicator may reach when drawing the bow, to help with aiming
+* `vr_aimIndicatorRangedSize` - determines the aim indicator's size while the bow is drawn
+
+## Configuring the comfort vignette
+
+When enabled, a vignette is rendered to reduce FOV and possibly help reduce motion sickness whenever there is artificial movement or rotation in the game.
+
+* `vr_comfortVignette` - enables (1) or disables (0) the comfort vignette
+* `vr_comfortVignetteRadius` - determines how large the vignette is
+* `vr_comfortVignetteCorridor` - determines the width of the corridor where the vignette is going from black to transparent
+
+## Configuring mouse movement behaviour
+
+By default, only horizontal mouse movements are translated to the VR view, and only if they leave a specified corridor in front of the player. You can configure the behaviour with these cvars:
+
+* `vr_decoupleMouseMovement` - If enabled (1), vertical mouse motions will not tilt the VR view (default).
+* `vr_decoupledMouseYawAngle` - determines a corridor in front of the player where horizontal mouse movement does not rotate the VR view, but only moves the aim indicator. Only when leaving the corridor is the view rotated. Makes aiming for objects in front of you more comfortable. Increase the angle for a wider corridor, or set to 0 to disable this behaviour.
 
 ## Miscellaneous options
 

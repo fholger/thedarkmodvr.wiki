@@ -23,6 +23,8 @@ Then click `Next`. You'll have to confirm you want to download this version, the
 
 ![Install step 2](http://tdm.frydrych.org/tdmvr_install2.png)
 
+Linux users will have to make the file `thedarkmodvr.x64` executable. Due to a current shortcoming of the installer, this is not done automatically.
+
 ## Updates
 
 If you want to update to a new version, you can run the installer and the above steps again. The installer will then bring your installation up to date.

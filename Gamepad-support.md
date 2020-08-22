@@ -112,3 +112,16 @@ Bindings while modifier key (LT) is held (focus on weapons):
 * Mod + R3 (long) - toggle lantern
 
 Feel free to modify the bindings any way you like!
+
+## Advanced options
+
+The following CVars are available to control aspects of gamepad input:
+
+* `in_padMouseSpeed` - controls how quickly the mouse cursor is moved by the sticks in the menu
+* `in_padDeadZone` - configures the dead zone for the sticks - you may wish to increase this if your sticks register input despite being in the neutral position
+* `in_padInverseRX` - inverts input from the right stick's X axis
+* `in_padInverseRY` - inverts input from the right stick's Y axis
+* `in_padLongPressTimeMs` - determines for how long a button needs to be pressed to register as a long press
+* `in_padL3HoldWhileDeflected` - if active, clicking the left stick will hold the associated action as long as the stick is deflected
+* `in_yawSpeed` - controls camera turning / horizontal aiming speed
+* `in_pitchSpeed` - controls vertical aiming speed

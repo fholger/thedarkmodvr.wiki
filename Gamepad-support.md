@@ -75,3 +75,40 @@ Lines starting with `//` are comments and ignored. Each mapping in the file is o
 ## Gamepad input in the menu and other UI elements
 
 Unfortunately, TDM's UI system is hardwired for keyboard and mouse input and it would take significant effort and refactoring to implement a gamepad-friendly navigation. In order to make the gamepad usable with UI at all, it currently acts as a mouse emulation - the sticks will move the mouse cursor, and the right trigger acts as the mouse button in the menu (in ingame UIs, whichever button is mapped to the attack action will serve to activate UI elements).
+
+## Sample layout
+
+The sample layout from above corresponds to the following button mappings:
+
+Left trigger (LT) is the modifier key.
+
+Bindings without modifier:
+
+* A - jump
+* B - crouch / B (long) - mantle
+* X - attack
+* Y - use inventory item / Y (long) - show inventory grid
+* RT - frob
+* LB - lean left
+* RB - lean right
+* LB+RB - lean forward
+* DPAD UP - previous inventory item / DPAD UP (long) - clear inventory selection
+* DPAD DOWN - next inventory item / DPAD DOWN (long) - drop inventory item
+* DPAD LEFT - cycle keys
+* DPAD RIGHT - cycle lockpicks
+* L3 aka left-stick click - run
+* R3 (long) - use spyglass
+* BACK - show objectives / BACK (long) - quicksave
+* START - toggle menu
+
+Bindings while modifier key (LT) is held (focus on weapons):
+
+* Mod + RT - attack
+* Mod + RB - parry
+* Mod + DPAD UP - previous weapon / Mod + DPAD UP (long) - holster weapon
+* Mod + DPAD DOWN - next weapon
+* Mod + DPAD LEFT - blackjack / Mod + DPAD LEFT (long) - sword
+* Mod + DPAD_RIGHT - broadhead arrows / Mod + DPAD_RIGHT (long) - water arrows
+* Mod + R3 (long) - toggle lantern
+
+Feel free to modify the bindings any way you like!

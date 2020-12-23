@@ -60,7 +60,7 @@ bindPadButton MOD_LONG_PRESS PAD_R3 "inventory_use '#str_02395'"
 // MISC
 bindPadButton PRESS PAD_BACK "_objectives"
 bindPadButton LONG_PRESS PAD_BACK "savegame quick"
-bindPadButton PRESS PAD_START "togglemenu"
+bindPadButton PRESS PAD_START "escape"
 ```
 
 Lines starting with `//` are comments and ignored. Each mapping in the file is of the form `bindPadButton <type> <button> <action>`, where `<type>` is one of:

@@ -15,7 +15,7 @@ In the first step, check the box `Custom version`:
 
 ![Install step 1](http://tdm.frydrych.org/tdmvr_install1.png)
 
-The installer will download a list of available versions and manifests. On the next page, select `beta209-01` as the base version and into the `Custom manifest URL` copy the following:
+The installer will download a list of available versions and manifests. On the next page, select `release209` as the base version and into the `Custom manifest URL` copy the following:
 
 http://tdm.frydrych.org/releases/vr/manifest.iniz
 

@@ -23,7 +23,7 @@ http://tdm.frydrych.org/releases/vr/manifest.iniz
 
 Then click `Next`. The installer will warn you that you are downloading a non-official build, and you'll have to confirm you want to download this version to continue. Then the installer will figure out what it needs to download and present you a summary. Confirm one more time, and the download and installation of The Dark Mod 2.10 along with the VR mod will begin.
 
-![Install step 2](http://tdm.frydrych.org/tdmvr_install2.png)
+![Install step 2](http://tdm.frydrych.org/tdm_installer_vr_manifest.jpg)
 
 Linux users will have to make the file `thedarkmodvr.x64` executable. Due to a current shortcoming of the installer, this is not done automatically.
 

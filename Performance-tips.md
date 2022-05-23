@@ -10,4 +10,5 @@ Therefore:
 * choose shadow mapping for better performance and *do not* enable soft shadows, as they tank performance!
 * *do not* enable Ambient Occlusion, as it tanks performance! The effect isn't nearly as important in VR as it is in the flat game, anyway.
 * you can choose 64 bit color precision and enable Bloom if you like, the overhead is negligible. Only if you really need that last bit of headroom to avoid reprojection you can try to disable Bloom.
+* experiment with Fixed Foveated Rendering, available in the "VR Settings" in the main menu. Fixed foveated rendering will render outer areas of the image at lower resolution to save some GPU performance at the cost of some visual fidelity. There are four areas of varying resolution which you can tweak in size by their radii in the options.
 * if you are in a tight spot performance-wise, consider under-sampling and reducing the FBO resolution in the menu.

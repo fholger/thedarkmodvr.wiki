@@ -1,11 +1,13 @@
 # Installing The Dark Mod VR
 
-## Download the new tdm_installer
+## Download the tdm_installer
 
-The TDM team is currently beta-testing a new installer that can be found in a [forum thread](https://forums.thedarkmod.com/index.php?/topic/20460-new-tdm_installer-and-dev-builds/), or follow these direct download links:
+The Dark Mod features its own installer that can install the current or any previous release as well as custom releases like this VR mod. Download it from the official website: [The Dark Mod installer](https://www.thedarkmod.com/downloads/)
 
-* [Windows version](http://darkmod.taaaki.za.net/zipsync/tdm_installer.exe.zip)
-* [Linux version](http://darkmod.taaaki.za.net/zipsync/tdm_installer.linux64.zip)
+Or use these direct links:
+
+* [Windows version](https://update.thedarkmod.com/zipsync/tdm_installer.exe.zip)
+* [Linux version](https://update.thedarkmod.com/zipsync/tdm_installer.linux64.zip)
 
 ## Install the VR custom version
 
@@ -15,11 +17,11 @@ In the first step, check the box `Custom version`:
 
 ![Install step 1](http://tdm.frydrych.org/tdmvr_install1.png)
 
-The installer will download a list of available versions and manifests. On the next page, select `release209` as the base version and into the `Custom manifest URL` copy the following:
+The installer will download a list of available versions and manifests. On the next page, select `release210` as the base version and into the `Custom manifest URL` copy the following URL:
 
 http://tdm.frydrych.org/releases/vr/manifest.iniz
 
-Then click `Next`. You'll have to confirm you want to download this version, then the installer will figure out what it needs to download and present you a summary. Confirm one more time, and the download and installation of The Dark Mod 2.08 along with the VR mod will begin.
+Then click `Next`. The installer will warn you that you are downloading a non-official build, and you'll have to confirm you want to download this version to continue. Then the installer will figure out what it needs to download and present you a summary. Confirm one more time, and the download and installation of The Dark Mod 2.10 along with the VR mod will begin.
 
 ![Install step 2](http://tdm.frydrych.org/tdmvr_install2.png)
 
